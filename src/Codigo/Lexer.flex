@@ -43,6 +43,28 @@ While {lexeme=yytext(); return Reservadas;}
 /*
 faltan (.) y (<)
 
+
+CP
+89400
+89450
+55719
+89[0-9]{3}
+
+CONTRASEÑA
+R7Xm5. (6,12)
+H9J20#
+[A-Z|a-z|0-9]{5,11}[\.!#]
+
+CORREO
+cloud87mago@gmail.com
+tareas12@gmail.com
+diegomoreeno@hotmail.com
+
+l22070024@cdmadero.tecnm.mx
+l21070581@cdmadero.tecnm.mx
+
+
+
 main()
 {
 int a,b,c=7;
