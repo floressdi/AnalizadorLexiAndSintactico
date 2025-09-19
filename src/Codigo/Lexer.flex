@@ -41,7 +41,30 @@ While {lexeme=yytext(); return Reservadas;}
 . {return ERROR;}
 
 /*
-faltan (.) y (<)
+FALTAN
+  Palabras clave
+    "public",
+    "class",
+    "static",
+    "void",
+    "String",
+    "double",
+    "boolean",
+    "return",
+    "for"
+
+  Operadores
+    "%",
+    "<",
+    ">",
+    "&&",
+    "|",
+    "!"
+
+  Separadores
+    "[",
+    "]",
+    "."
 
 
 CP
