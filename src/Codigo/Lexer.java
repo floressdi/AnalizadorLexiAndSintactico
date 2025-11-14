@@ -5,6 +5,7 @@
 package Codigo;
 import static Codigo.Tokens.*;
 
+
 @SuppressWarnings("fallthrough")
 class Lexer {
 
@@ -61,14 +62,14 @@ class Lexer {
   private static final int [] ZZ_CMAP_BLOCKS = zzUnpackcmap_blocks();
 
   private static final String ZZ_CMAP_BLOCKS_PACKED_0 =
-    "\11\0\1\1\1\2\2\3\1\2\22\0\1\1\6\0"+
-    "\1\4\1\5\1\6\1\7\1\10\1\1\1\11\1\0"+
-    "\1\12\12\13\1\0\1\4\1\0\1\14\3\0\26\15"+
-    "\1\16\3\15\4\0\1\15\1\0\1\17\1\15\1\20"+
-    "\1\15\1\21\1\22\1\15\1\23\1\24\2\15\1\25"+
-    "\1\26\1\27\1\30\2\15\1\31\1\32\1\33\6\15"+
-    "\1\4\1\0\1\4\7\0\1\3\u01a2\0\2\3\326\0"+
-    "\u0100\3";
+    "\11\0\1\1\1\2\2\3\1\2\22\0\1\1\1\4"+
+    "\1\5\4\0\1\6\2\7\1\10\1\11\1\7\1\12"+
+    "\1\13\1\14\12\15\1\0\1\7\1\16\1\17\1\20"+
+    "\2\0\32\21\1\7\1\22\1\7\1\0\1\21\1\0"+
+    "\1\23\1\24\1\25\1\21\1\26\1\27\1\21\1\30"+
+    "\1\31\2\21\1\32\1\33\1\34\1\35\2\21\1\36"+
+    "\1\37\1\40\1\41\1\21\1\42\3\21\1\7\1\0"+
+    "\1\7\7\0\1\3\u01a2\0\2\3\326\0\u0100\3";
 
   private static int [] zzUnpackcmap_blocks() {
     int [] result = new int[1024];
@@ -95,13 +96,14 @@ class Lexer {
   private static final int [] ZZ_ACTION = zzUnpackAction();
 
   private static final String ZZ_ACTION_PACKED_0 =
-    "\1\0\1\1\1\2\2\3\1\4\1\5\1\6\1\7"+
-    "\1\10\1\11\7\12\1\0\1\2\1\10\4\12\1\13"+
-    "\2\12\1\0\1\10\5\12\5\10\1\14\1\10\1\15"+
-    "\1\10";
+    "\1\0\1\1\1\2\3\1\1\3\1\4\1\5\1\6"+
+    "\1\7\1\10\1\11\1\12\1\13\12\14\1\15\1\0"+
+    "\1\16\3\0\1\2\1\0\1\17\1\20\1\21\5\14"+
+    "\1\22\5\14\1\23\1\0\1\10\6\14\1\0\1\2"+
+    "\3\14";
 
   private static int [] zzUnpackAction() {
-    int [] result = new int[44];
+    int [] result = new int[61];
     int offset = 0;
     offset = zzUnpackAction(ZZ_ACTION_PACKED_0, offset, result);
     return result;
@@ -126,15 +128,17 @@ class Lexer {
   private static final int [] ZZ_ROWMAP = zzUnpackRowMap();
 
   private static final String ZZ_ROWMAP_PACKED_0 =
-    "\0\0\0\34\0\70\0\34\0\124\0\34\0\34\0\34"+
-    "\0\160\0\214\0\34\0\250\0\304\0\340\0\374\0\u0118"+
-    "\0\u0134\0\u0150\0\u016c\0\u0188\0\u01a4\0\u01c0\0\u01dc\0\u01f8"+
-    "\0\u0214\0\250\0\u0230\0\u024c\0\u0268\0\u0284\0\u02a0\0\u02bc"+
-    "\0\u02d8\0\u02f4\0\u0310\0\34\0\u032c\0\u0348\0\u0364\0\u0380"+
-    "\0\u039c\0\u03b8\0\u03d4\0\u03d4";
+    "\0\0\0\43\0\106\0\151\0\214\0\257\0\43\0\43"+
+    "\0\43\0\43\0\322\0\365\0\u0118\0\u013b\0\u015e\0\u0181"+
+    "\0\u01a4\0\u01c7\0\u01ea\0\u020d\0\u0230\0\u0253\0\u0276\0\u0299"+
+    "\0\u02bc\0\43\0\214\0\43\0\u02df\0\u0302\0\u0325\0\u0348"+
+    "\0\u036b\0\43\0\43\0\43\0\u038e\0\u03b1\0\u03d4\0\u03f7"+
+    "\0\u041a\0\u0181\0\u043d\0\u0460\0\u0483\0\u04a6\0\u04c9\0\43"+
+    "\0\u04ec\0\u036b\0\u050f\0\u0532\0\u0555\0\u0578\0\u059b\0\u05be"+
+    "\0\u05e1\0\43\0\u0604\0\u0627\0\u064a";
 
   private static int [] zzUnpackRowMap() {
-    int [] result = new int[44];
+    int [] result = new int[61];
     int offset = 0;
     offset = zzUnpackRowMap(ZZ_ROWMAP_PACKED_0, offset, result);
     return result;
@@ -157,30 +161,49 @@ class Lexer {
   private static final int [] ZZ_TRANS = zzUnpacktrans();
 
   private static final String ZZ_TRANS_PACKED_0 =
-    "\1\2\2\3\1\0\1\4\1\5\1\4\1\6\1\7"+
-    "\1\10\1\11\1\12\1\13\1\14\1\15\1\14\1\16"+
-    "\1\17\1\20\1\14\1\21\1\14\1\22\5\14\35\0"+
-    "\2\3\42\0\1\23\34\0\1\24\34\0\1\25\33\0"+
-    "\1\14\1\0\17\14\13\0\1\14\1\0\6\14\1\26"+
-    "\10\14\13\0\1\14\1\0\6\14\1\27\10\14\13\0"+
-    "\1\14\1\0\10\14\1\30\6\14\13\0\1\14\1\0"+
-    "\10\14\1\31\6\14\13\0\1\14\1\0\5\14\1\32"+
-    "\4\14\1\33\4\14\13\0\1\14\1\0\2\14\1\34"+
-    "\14\14\13\0\1\35\20\0\2\24\2\0\30\24\13\0"+
-    "\1\36\33\0\1\14\1\0\7\14\1\37\7\14\13\0"+
-    "\1\14\1\0\2\14\1\40\14\14\13\0\1\14\1\0"+
-    "\15\14\1\41\1\14\13\0\1\14\1\0\13\14\1\42"+
-    "\3\14\13\0\1\14\1\0\16\14\1\32\13\0\1\14"+
-    "\1\0\7\14\1\43\7\14\6\0\1\44\4\0\1\35"+
-    "\33\0\1\45\33\0\1\14\1\0\10\14\1\41\6\14"+
-    "\13\0\1\14\1\0\14\14\1\32\2\14\13\0\1\14"+
-    "\1\0\4\14\1\32\12\14\13\0\1\14\1\0\2\14"+
-    "\1\33\14\14\13\0\1\14\1\0\12\14\1\32\4\14"+
-    "\13\0\1\46\33\0\1\47\33\0\1\50\33\0\1\51"+
-    "\33\0\1\52\33\0\1\53\33\0\1\54\20\0";
+    "\1\2\2\3\1\0\1\4\1\5\1\6\1\7\1\10"+
+    "\1\11\1\12\1\2\1\13\1\14\1\15\1\16\1\17"+
+    "\1\20\1\2\1\20\1\21\1\22\1\23\1\24\1\20"+
+    "\1\25\1\20\1\26\2\20\1\27\1\20\1\30\1\20"+
+    "\1\31\44\0\2\3\57\0\1\32\23\0\5\33\1\34"+
+    "\14\33\1\35\20\33\2\36\2\0\37\36\10\0\1\37"+
+    "\3\0\1\40\41\0\1\41\1\0\1\14\44\0\1\42"+
+    "\42\0\1\43\42\0\1\44\40\0\1\20\3\0\1\20"+
+    "\1\0\20\20\15\0\1\20\3\0\1\20\1\0\12\20"+
+    "\1\45\5\20\15\0\1\20\3\0\1\20\1\0\5\20"+
+    "\1\46\12\20\15\0\1\20\3\0\1\20\1\0\7\20"+
+    "\1\47\10\20\15\0\1\20\3\0\1\20\1\0\1\23"+
+    "\6\20\1\50\2\20\1\51\5\20\15\0\1\20\3\0"+
+    "\1\20\1\0\4\20\1\52\4\20\1\53\6\20\15\0"+
+    "\1\20\3\0\1\20\1\0\1\54\17\20\15\0\1\20"+
+    "\3\0\1\20\1\0\3\20\1\55\14\20\15\0\1\20"+
+    "\3\0\1\20\1\0\13\20\1\56\4\20\15\0\1\20"+
+    "\3\0\1\20\1\0\5\20\1\57\12\20\2\33\2\0"+
+    "\37\33\6\0\1\60\34\0\10\37\1\61\32\37\2\40"+
+    "\2\0\37\40\15\0\1\62\42\0\1\20\3\0\1\20"+
+    "\1\0\12\20\1\63\5\20\15\0\1\20\3\0\1\20"+
+    "\1\0\1\51\17\20\15\0\1\20\3\0\1\20\1\0"+
+    "\14\20\1\64\3\20\15\0\1\20\3\0\1\20\1\0"+
+    "\12\20\1\65\5\20\15\0\1\20\3\0\1\20\1\0"+
+    "\13\20\1\52\4\20\15\0\1\20\3\0\1\20\1\0"+
+    "\15\20\1\52\2\20\15\0\1\20\3\0\1\20\1\0"+
+    "\6\20\1\66\11\20\15\0\1\20\3\0\1\20\1\0"+
+    "\15\20\1\67\2\20\15\0\1\20\3\0\1\20\1\0"+
+    "\16\20\1\64\1\20\15\0\1\20\3\0\1\20\1\0"+
+    "\6\20\1\70\11\20\10\37\1\71\3\37\1\72\26\37"+
+    "\15\0\1\20\3\0\1\20\1\0\7\20\1\73\10\20"+
+    "\15\0\1\20\3\0\1\20\1\0\3\20\1\52\14\20"+
+    "\15\0\1\20\3\0\1\20\1\0\1\53\17\20\15\0"+
+    "\1\20\3\0\1\20\1\0\11\20\1\52\6\20\15\0"+
+    "\1\20\3\0\1\20\1\0\16\20\1\74\1\20\15\0"+
+    "\1\20\3\0\1\20\1\0\7\20\1\64\10\20\10\37"+
+    "\1\71\3\37\1\0\26\37\15\0\1\20\3\0\1\20"+
+    "\1\0\3\20\1\75\14\20\15\0\1\20\3\0\1\20"+
+    "\1\0\13\20\1\66\4\20\15\0\1\20\3\0\1\20"+
+    "\1\0\1\66\17\20";
 
   private static int [] zzUnpacktrans() {
-    int [] result = new int[1008];
+    int [] result = new int[1645];
     int offset = 0;
     offset = zzUnpacktrans(ZZ_TRANS_PACKED_0, offset, result);
     return result;
@@ -223,11 +246,12 @@ class Lexer {
   private static final int [] ZZ_ATTRIBUTE = zzUnpackAttribute();
 
   private static final String ZZ_ATTRIBUTE_PACKED_0 =
-    "\1\0\1\11\1\1\1\11\1\1\3\11\2\1\1\11"+
-    "\7\1\1\0\11\1\1\0\6\1\1\11\10\1";
+    "\1\0\1\11\4\1\4\11\17\1\1\11\1\0\1\11"+
+    "\3\0\1\1\1\0\3\11\13\1\1\11\1\0\7\1"+
+    "\1\0\1\11\3\1";
 
   private static int [] zzUnpackAttribute() {
-    int [] result = new int[44];
+    int [] result = new int[61];
     int offset = 0;
     offset = zzUnpackAttribute(ZZ_ATTRIBUTE_PACKED_0, offset, result);
     return result;
@@ -287,11 +311,9 @@ class Lexer {
   private int zzFinalHighSurrogate = 0;
 
   /** Number of newlines encountered up to the start of the matched text. */
-  @SuppressWarnings("unused")
   private int yyline;
 
   /** Number of characters from the last newline up to the start of the matched text. */
-  @SuppressWarnings("unused")
   private int yycolumn;
 
   /** Number of characters up to the start of the matched text. */
@@ -597,6 +619,63 @@ class Lexer {
     while (true) {
       zzMarkedPosL = zzMarkedPos;
 
+      boolean zzR = false;
+      int zzCh;
+      int zzCharCount;
+      for (zzCurrentPosL = zzStartRead  ;
+           zzCurrentPosL < zzMarkedPosL ;
+           zzCurrentPosL += zzCharCount ) {
+        zzCh = Character.codePointAt(zzBufferL, zzCurrentPosL, zzMarkedPosL);
+        zzCharCount = Character.charCount(zzCh);
+        switch (zzCh) {
+        case '\u000B':  // fall through
+        case '\u000C':  // fall through
+        case '\u0085':  // fall through
+        case '\u2028':  // fall through
+        case '\u2029':
+          yyline++;
+          yycolumn = 0;
+          zzR = false;
+          break;
+        case '\r':
+          yyline++;
+          yycolumn = 0;
+          zzR = true;
+          break;
+        case '\n':
+          if (zzR)
+            zzR = false;
+          else {
+            yyline++;
+            yycolumn = 0;
+          }
+          break;
+        default:
+          zzR = false;
+          yycolumn += zzCharCount;
+        }
+      }
+
+      if (zzR) {
+        // peek one character ahead if it is
+        // (if we have counted one line too much)
+        boolean zzPeek;
+        if (zzMarkedPosL < zzEndReadL)
+          zzPeek = zzBufferL[zzMarkedPosL] == '\n';
+        else if (zzAtEOF)
+          zzPeek = false;
+        else {
+          boolean eof = zzRefill();
+          zzEndReadL = zzEndRead;
+          zzMarkedPosL = zzMarkedPos;
+          zzBufferL = zzBuffer;
+          if (eof)
+            zzPeek = false;
+          else
+            zzPeek = zzBufferL[zzMarkedPosL] == '\n';
+        }
+        if (zzPeek) yyline--;
+      }
       zzAction = -1;
 
       zzCurrentPosL = zzCurrentPos = zzStartRead = zzMarkedPosL;
@@ -667,67 +746,97 @@ class Lexer {
             { return ERROR;
             }
           // fall through
-          case 14: break;
+          case 20: break;
           case 2:
-            { /*Ignore*/
+            { /* ignore */
             }
           // fall through
-          case 15: break;
+          case 21: break;
           case 3:
             { lexeme=yytext(); return OperadorLog;
             }
           // fall through
-          case 16: break;
+          case 22: break;
           case 4:
             { return Multiplicacion;
             }
           // fall through
-          case 17: break;
+          case 23: break;
           case 5:
             { return Suma;
             }
           // fall through
-          case 18: break;
+          case 24: break;
           case 6:
             { return Resta;
             }
           // fall through
-          case 19: break;
+          case 25: break;
           case 7:
             { return Division;
             }
           // fall through
-          case 20: break;
+          case 26: break;
           case 8:
             { lexeme=yytext(); return Numero;
             }
           // fall through
-          case 21: break;
+          case 27: break;
           case 9:
+            { return Menor;
+            }
+          // fall through
+          case 28: break;
+          case 10:
             { return Igual;
             }
           // fall through
-          case 22: break;
-          case 10:
+          case 29: break;
+          case 11:
+            { return Mayor;
+            }
+          // fall through
+          case 30: break;
+          case 12:
             { lexeme=yytext(); return Identificador;
             }
           // fall through
-          case 23: break;
-          case 11:
+          case 31: break;
+          case 13:
+            { return Diferente;
+            }
+          // fall through
+          case 32: break;
+          case 14:
+            { lexeme=yytext(); return Cadena;
+            }
+          // fall through
+          case 33: break;
+          case 15:
+            { return MenorIgual;
+            }
+          // fall through
+          case 34: break;
+          case 16:
+            { return IgualIgual;
+            }
+          // fall through
+          case 35: break;
+          case 17:
+            { return MayorIgual;
+            }
+          // fall through
+          case 36: break;
+          case 18:
             { lexeme=yytext(); return Reservadas;
             }
           // fall through
-          case 24: break;
-          case 12:
-            { lexeme=yytext(); return NumeroControl;
+          case 37: break;
+          case 19:
+            { lexeme=yytext(); return Caracter;
             }
           // fall through
-          case 25: break;
-          case 13:
-            { lexeme=yytext(); return NumeroTelefono;
-            }
-          // fall through
-          case 26: break;
+          case 38: break;
           default:
             zzScanError(ZZ_NO_MATCH);
         }

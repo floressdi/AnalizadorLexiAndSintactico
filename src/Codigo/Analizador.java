@@ -19,7 +19,7 @@ public class Analizador {
                         salida.append("Token: ").append(token).append(" = ").append(lexer.lexeme).append("\n");
                         break;
 
-                    case Suma, Resta, Multiplicacion, Division, Igual:
+                    case Suma, Resta, Multiplicacion, Division, Igual, Mayor, Menor, Diferente, Cadena, MenorIgual, IgualIgual, MayorIgual, Caracter:
                         salida.append("Token: ").append(token).append("\n");
                         break;
 
